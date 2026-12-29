@@ -18,7 +18,7 @@ const supabase = createClient(
 
 const uploadsDir = path.join(__dirname, 'public', 'uploads');
 if (!fs.existsSync(uploadsDir)) {
-  fs.mkdirSync(uploadsDir, { recursive: true });
+ // fs.mkdirSync(uploadsDir, { recursive: true });
 }
 
 // --- UNIFIED INVOICE NUMBER GENERATOR (Starts from 10000) ---
